@@ -1,0 +1,34 @@
+[data-test=presentationTitle],
+[data-test=mirrorWebcamBtn],
+[data-test=chatWelcomeMessageText] {
+	display: none;
+}
+
+[data-test=presentationTitle] + span {
+	display: none;
+}
+
+.Toastify {
+	display: none;
+}
+
+ul.MuiList-root.MuiList-padding.MuiMenu-list > li.MuiButtonBase-root.MuiMenuItem-root.MuiMenuItem-root:has(i.icon-bbb-lock),
+ul.MuiList-root.MuiList-padding.MuiMenu-list > li.MuiButtonBase-root.MuiMenuItem-root.MuiMenuItem-root:has(i.icon-bbb-user),
+ul.MuiList-root.MuiList-padding.MuiMenu-list > li.MuiButtonBase-root.MuiMenuItem-root.MuiMenuItem-root:has(i.icon-bbb-download),
+ul.MuiList-root.MuiList-padding.MuiMenu-list > li.MuiButtonBase-root.MuiMenuItem-root.MuiMenuItem-root:has(i.icon-bbb-copy),
+ul.MuiList-root.MuiList-padding.MuiMenu-list > li.MuiButtonBase-root.MuiMenuItem-root.MuiMenuItem-root:has(i.icon-bbb-clear_status),
+ul.MuiList-root.MuiList-padding.MuiMenu-list > li.MuiButtonBase-root.MuiMenuItem-root.MuiMenuItem-root:has(i.icon-bbb-closed_caption),
+ul.MuiList-root.MuiList-padding.MuiMenu-list > li.MuiButtonBase-root.MuiMenuItem-root.MuiMenuItem-root:has(i.icon-bbb-multi_whiteboard),
+ul.MuiList-root.MuiList-padding.MuiMenu-list > li.MuiButtonBase-root.MuiMenuItem-root.MuiMenuItem-root:has(i.icon-bbb-settings),
+ul.MuiList-root.MuiList-padding.MuiMenu-list > li.MuiButtonBase-root.MuiMenuItem-root.MuiMenuItem-root:has(i.icon-bbb-about),
+ul.MuiList-root.MuiList-padding.MuiMenu-list > li.MuiButtonBase-root.MuiMenuItem-root.MuiMenuItem-root:has(i.icon-bbb-help),
+ul.MuiList-root.MuiList-padding.MuiMenu-list > li.MuiButtonBase-root.MuiMenuItem-root.MuiMenuItem-root:has(i.icon-bbb-shortcuts),
+ul.MuiList-root.MuiList-padding.MuiMenu-list > li.MuiButtonBase-root.MuiMenuItem-root.MuiMenuItem-root:has(i.icon-bbb-rooms),
+ul.MuiList-root.MuiList-padding.MuiMenu-list > hr.MuiDivider-root.MuiDivider-fullWidth {
+	display: none;
+}
+
+#simpleModal label[for='confirmationCheckbox'] {
+      display: none;
+}
+

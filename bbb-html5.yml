@@ -1,0 +1,86 @@
+public:
+  app:
+    customStyleUrl: https://bbb.llvc.top/custom.css
+    askForConfirmationOnLeave: false
+    defaultSettings:
+      application:
+        overrideLocale: zh-CN
+  chat:
+    enabled: true
+  notes:
+    enabled: false
+  layout:
+    hidePresentationOnJoin: true
+    showParticipantsOnLogin: false
+  poll:
+    enabled: false
+  externalVideoPlayer:
+    enabled: false
+  timer:
+    enabled: false
+  selectRandomUser:
+    enabled: false
+  kurento:
+    screenshare:
+      constraints:
+        selfBrowserSurface: exclude
+        audio:
+          echoCancellation: true
+    cameraProfiles:
+      - id: low-u30
+        name: low-u30
+        bitrate: 30
+        hidden: true
+      - id: low-u25
+        name: low-u25
+        bitrate: 40
+        hidden: true
+      - id: low-u20
+        name: low-u20
+        bitrate: 50
+        hidden: true
+      - id: low-u15
+        name: low-u15
+        bitrate: 70
+        hidden: true
+      - id: low-u12
+        name: low-u12
+        bitrate: 90
+        hidden: true
+      - id: low-u8
+        name: low-u8
+        bitrate: 100
+        hidden: true
+      - id: low
+        name: Low
+        default: false
+        bitrate: 100
+      - id: medium
+        name: Medium
+        default: false
+        bitrate: 200
+      - id: high
+        name: High
+        default: false
+        bitrate: 500
+        constraints:
+          width: 1280
+          height: 720
+          frameRate: 15
+      - id: hd
+        name: 1280*720
+        default: false
+        bitrate: 800
+        constraints:
+          width: 1280
+          height: 720
+          frameRate: 30
+      - id: fhd
+        name: 1920*1080
+        hidden: false
+        default: true
+        bitrate: 1500
+        constraints:
+          width: 1920
+          height: 1080
+    autoShareWebcam: true
